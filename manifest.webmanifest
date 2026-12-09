@@ -1,7 +1,7 @@
 {
   "name": "Fascicolo in Chiaro",
   "short_name": "Fascicolo",
-  "description": "Due offerte a pagamento, prezzo su richiesta. Schede di esempio del fascicolo di commessa.",
+  "description": "Per imprese, chi finanzia e chi investe in un immobile. Due offerte, prezzo su richiesta.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
