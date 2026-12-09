@@ -1,7 +1,7 @@
 {
   "name": "Fascicolo in Chiaro",
   "short_name": "Fascicolo",
-  "description": "Finanza dell'operazione immobiliare. Fascicolo per banca e finanziatore.",
+  "description": "Due offerte a pagamento, prezzo su richiesta. Schede di esempio del fascicolo di commessa.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
