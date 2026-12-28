@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-labelledby="titolo desc">
+  <title id="titolo">Esempio — Scheda di sintesi della commessa e quadro finanziario</title>
+  <desc id="desc">Pagina di esempio del fascicolo per Appalti Esempio S.r.l. e Dimostrativo S.r.l., Comune di Carta. Contratto 240.000 euro, budget 180.000 euro, SAL approvato 90.000 euro, crediti ammissibili 45.000 euro, erogabile oggi 36.000 euro.</desc>
+  <rect width="794" height="1123" fill="#fffdf8"/>
+  <rect x="28" y="28" width="738" height="1067" fill="none" stroke="#e4d9c8" stroke-width="2"/>
+  <rect x="48" y="48" width="698" height="8" fill="#1f4e79"/>
+  <text x="48" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#74685c" letter-spacing="2.4">FASCICOLO IN CHIARO</text>
+  <text x="746" y="92" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#74685c">Pagina 1 di 2</text>
+  <text x="48" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1c1712">Scheda di sintesi della commessa</text>
+  <text x="48" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f4e79">Quadro finanziario · Comune di Carta</text>
+  <text x="48" y="192" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Impresa: Appalti Esempio S.r.l.</text>
+  <text x="48" y="214" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Committente: Dimostrativo S.r.l.</text>
+  <text x="48" y="236" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Luogo: Comune di Carta · Importi IVA esclusa</text>
+
+  <g font-family="Source Sans 3, Arial, sans-serif" font-size="16">
+    <rect x="48" y="260" width="698" height="36" fill="#f7f1e8"/>
+    <text x="60" y="284" fill="#74685c">Contratto</text>
+    <text x="734" y="284" text-anchor="end" fill="#1c1712" font-weight="700">240.000 €</text>
+    <rect x="48" y="296" width="698" height="36" fill="#fffdf8"/>
+    <text x="60" y="320" fill="#74685c">Budget dei costi di commessa</text>
+    <text x="734" y="320" text-anchor="end" fill="#1c1712" font-weight="700">180.000 €</text>
+    <rect x="48" y="332" width="698" height="36" fill="#f7f1e8"/>
+    <text x="60" y="356" fill="#74685c">SAL approvato</text>
+    <text x="734" y="356" text-anchor="end" fill="#1c1712" font-weight="700">90.000 €</text>
+    <rect x="48" y="368" width="698" height="36" fill="#fffdf8"/>
+    <text x="60" y="392" fill="#74685c">Crediti ammissibili</text>
+    <text x="734" y="392" text-anchor="end" fill="#1c1712" font-weight="700">45.000 €</text>
+    <rect x="48" y="404" width="698" height="36" fill="#f7f1e8"/>
+    <text x="60" y="428" fill="#74685c">Erogabile oggi</text>
+    <text x="734" y="428" text-anchor="end" fill="#1c1712" font-weight="700">36.000 €</text>
+    <rect x="48" y="440" width="698" height="36" fill="#fffdf8"/>
+    <text x="60" y="464" fill="#74685c">Cassa previsionale con SAL futuri</text>
+    <text x="734" y="464" text-anchor="end" fill="#1c1712" font-weight="700">150.000 €</text>
+    <rect x="48" y="476" width="698" height="36" fill="#f7f1e8"/>
+    <text x="60" y="500" fill="#74685c">Costo a finire</text>
+    <text x="734" y="500" text-anchor="end" fill="#1c1712" font-weight="700">110.000 €</text>
+    <rect x="48" y="512" width="698" height="36" fill="#fffdf8"/>
+    <text x="60" y="536" fill="#74685c">Copertura del debito (DSCR)</text>
+    <text x="734" y="536" text-anchor="end" fill="#1c1712" font-weight="700">1,45x</text>
+  </g>
+
+  <text x="48" y="586" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#1c1712">Lettura per chi finanzia</text>
+  <text x="48" y="616" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Linea chiesta 120.000 €. Anticipo di esempio all’80%: 36.000 €.</text>
+  <text x="48" y="640" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Sospeso 84.000 €, in attesa di fatture ammissibili nuove.</text>
+  <text x="48" y="664" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">SAL futuri: 150.000 € residui, in 2 SAL da 75.000 € al mese 3 e al mese 5.</text>
+  <text x="48" y="688" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Costo a finire 110.000 €, coperto dai SAL residui e dai crediti in incasso.</text>
+
+  <rect x="48" y="724" width="698" height="1" fill="#e4d9c8"/>
+  <text x="48" y="760" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#1c1712">Strumento compilato nell’esempio</text>
+  <text x="48" y="790" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Anticipo fatture su 45.000 € di crediti ammissibili.</text>
+  <text x="48" y="814" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Base anticipabile all’80%: 36.000 €. Rientro a 60 giorni.</text>
+  <text x="48" y="838" font-family="Source Sans 3, Arial, sans-serif" font-size="15" fill="#1c1712">Saldo residuo 9.000 € accreditato all’impresa, al netto degli oneri concordati.</text>
+
+  <text x="48" y="1048" font-family="Source Sans 3, Arial, sans-serif" font-size="13" fill="#74685c">Dati finti di lettura. La delibera e l’offerta di credito restano di chi finanzia.</text>
+  <text x="48" y="1070" font-family="Source Sans 3, Arial, sans-serif" font-size="13" fill="#74685c">Fascicolo in Chiaro · esempio dimostrativo</text>
+
+  <g transform="translate(560 860) rotate(-18)">
+    <rect x="0" y="0" width="196" height="72" rx="4" fill="none" stroke="#9a3b32" stroke-width="5"/>
+    <text x="98" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" fill="#9a3b32" letter-spacing="4">ESEMPIO</text>
+  </g>
+</svg>

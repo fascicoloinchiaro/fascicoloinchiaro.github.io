@@ -105,6 +105,30 @@
     if (barra) barra.style.width = punteggio + "%";
     if (metro) metro.setAttribute("aria-valuenow", String(punteggio));
 
+    var servizio = document.querySelector("a[href^='/richiesta/?formula=fascicolo']");
+    var strumento = document.querySelector("a[href^='/richiesta/?formula=strumento']");
+    var query =
+      "&punteggio=" +
+      encodeURIComponent(String(punteggio)) +
+      "&fascia=" +
+      encodeURIComponent(banda.etichetta) +
+      "&segnate=" +
+      encodeURIComponent(String(segnate));
+    if (servizio) servizio.setAttribute("href", "/richiesta/?formula=fascicolo" + query);
+    if (strumento) strumento.setAttribute("href", "/richiesta/?formula=strumento" + query);
+    try {
+      sessionStorage.setItem(
+        "fascicolo-autovalutazione",
+        JSON.stringify({
+          punteggio: punteggio,
+          fascia: banda.etichetta,
+          segnate: segnate,
+        }),
+      );
+    } catch (errore) {
+      /* la lettura resta sul dispositivo */
+    }
+
     if (elenco && vuoto) {
       elenco.innerHTML = "";
       if (aperte.length === 0) {
