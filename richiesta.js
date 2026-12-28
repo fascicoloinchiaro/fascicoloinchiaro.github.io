@@ -190,19 +190,30 @@
     });
   }
 
-  function copia(valore, esito) {
-    var fatto = function () {
+  var ultimoAvviso = 0;
+  var attesaAvviso = 0;
+
+  function copia(valore, esito, messaggio, richiestaManuale) {
+    if (attesaAvviso) {
+      window.clearTimeout(attesaAvviso);
+      attesaAvviso = 0;
+    }
+    var id = ++ultimoAvviso;
+    function conferma() {
+      if (id !== ultimoAvviso) return;
       if (!esito) return;
       esito.hidden = false;
-      esito.textContent = "Testo copiato. Puoi incollarlo nel messaggio di posta.";
-    };
+      esito.textContent = messaggio;
+    }
+    conferma();
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(valore).then(fatto, function () {
-        window.prompt("Copia il testo:", valore);
+      navigator.clipboard.writeText(valore).then(conferma, function () {
+        if (id !== ultimoAvviso) return;
+        window.prompt(richiestaManuale, valore);
       });
       return;
     }
-    window.prompt("Copia il testo:", valore);
+    window.prompt(richiestaManuale, valore);
   }
 
   function preparaGrazie() {
@@ -227,16 +238,17 @@
     var copiaEmail = document.getElementById("copia-email");
     if (copiaTesto) {
       copiaTesto.addEventListener("click", function () {
-        copia(testoRichiesta, esito);
+        copia(
+          testoRichiesta,
+          esito,
+          "Testo copiato. Puoi incollarlo nel messaggio di posta.",
+          "Copia il testo:",
+        );
       });
     }
     if (copiaEmail) {
       copiaEmail.addEventListener("click", function () {
-        copia(EMAIL, esito);
-        if (esito) {
-          esito.hidden = false;
-          esito.textContent = "Indirizzo copiato: " + EMAIL;
-        }
+        copia(EMAIL, esito, "Indirizzo email copiato: " + EMAIL + ".", "Copia l'indirizzo email:");
       });
     }
   }
