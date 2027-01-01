@@ -1,5 +1,5 @@
-const CACHE = "fascicolo-0a573483a23a";
-const PRECACHE = ["/offline.html","/offline.css","/assets/index-DBviPDon.css","/logo.svg","/icon-180.png","/icon-192.png","/icon-512.png","/icon-512-maskable.png"];
+const CACHE = "fascicolo-a07f9685752b";
+const PRECACHE = ["/offline.html","/offline.css","/assets/index-C3hZzOG8.css","/logo.svg","/icon-180.png","/icon-192.png","/icon-512.png","/icon-512-maskable.png"];
 
 self.addEventListener("install", (evento) => {
   evento.waitUntil(
