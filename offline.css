@@ -1,0 +1,36 @@
+html {
+  background: #f3eee6;
+  color: #1c1712;
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+body {
+  margin: 0;
+  font-family: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  background: #f3eee6;
+}
+main {
+  max-width: 36rem;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+h1 {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 600;
+  line-height: 1.15;
+}
+p {
+  text-align: justify;
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+a {
+  color: #1f4e79;
+}
+@media (max-width: 27rem) {
+  p {
+    text-align: start;
+  }
+}
